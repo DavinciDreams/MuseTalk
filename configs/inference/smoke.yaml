@@ -1,0 +1,4 @@
+smoke:
+  video_path: "data/smoke/yongen_frame.png"
+  audio_path: "data/smoke/yongen_short.wav"
+  result_name: "smoke.mp4"
